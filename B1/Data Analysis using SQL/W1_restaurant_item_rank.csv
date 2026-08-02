@@ -1,0 +1,81 @@
+restaurant_id,restaurant_name,cuisine,item_count,rnk
+80,Wright Kitchen,North Indian,5,1
+79,Baker Kitchen,Chinese,5,1
+78,Ellis Kitchen,North Indian,5,1
+77,Rocha Kitchen,Bakery,5,1
+76,Foster Kitchen,Bakery,5,1
+75,Rios Kitchen,Bakery,5,1
+74,Edwards Kitchen,Cafe,5,1
+73,Walter Kitchen,North Indian,5,1
+72,Hahn Kitchen,South Indian,5,1
+71,Clark Kitchen,Bakery,5,1
+70,Adams Kitchen,Mughlai,5,1
+69,Stewart Kitchen,North Indian,5,1
+68,Johnson Kitchen,Cafe,5,1
+67,Perez Kitchen,North Indian,5,1
+66,Parsons Kitchen,Italian,5,1
+65,Cameron Kitchen,South Indian,5,1
+64,Cohen Kitchen,Chinese,5,1
+63,Hawkins Kitchen,Cafe,5,1
+62,Bowman Kitchen,South Indian,5,1
+61,Mayo Kitchen,Chinese,5,1
+60,Gray Kitchen,Chinese,5,1
+59,Martin Kitchen,North Indian,5,1
+58,Daniel Kitchen,South Indian,5,1
+57,Jackson Kitchen,North Indian,5,1
+56,Lynch Kitchen,Mughlai,5,1
+55,Wong Kitchen,Italian,5,1
+54,Zuniga Kitchen,Cafe,5,1
+53,Adams Kitchen,Mughlai,5,1
+52,Clark Kitchen,Bakery,5,1
+51,Wood Kitchen,Mughlai,5,1
+50,Diaz Kitchen,South Indian,5,1
+49,Reid Kitchen,Italian,5,1
+48,Ramirez Kitchen,Italian,5,1
+47,Garcia Kitchen,South Indian,5,1
+46,Hall Kitchen,Mexican,5,1
+45,Miller Kitchen,South Indian,5,1
+44,Roberts Kitchen,Mughlai,5,1
+43,Perez Kitchen,North Indian,5,1
+42,Williams Kitchen,Italian,5,1
+41,Bush Kitchen,North Indian,5,1
+40,Ray Kitchen,Chinese,5,1
+39,Hensley Kitchen,Mexican,5,1
+38,Montgomery Kitchen,North Indian,5,1
+37,Calderon Kitchen,South Indian,5,1
+36,Arnold Kitchen,Cafe,5,1
+35,Gray Kitchen,Mughlai,5,1
+34,Dudley Kitchen,Mughlai,5,1
+33,Herrera Kitchen,North Indian,5,1
+32,Blair Kitchen,North Indian,5,1
+31,Roman Kitchen,Mexican,5,1
+30,Munoz Kitchen,North Indian,5,1
+29,Abbott Kitchen,Italian,5,1
+28,Davis Kitchen,Italian,5,1
+27,Davis Kitchen,South Indian,5,1
+26,Rogers Kitchen,Bakery,5,1
+25,Bernard Kitchen,Chinese,5,1
+24,Moore Kitchen,Chinese,5,1
+23,Peterson Kitchen,South Indian,5,1
+22,Wolfe Kitchen,North Indian,5,1
+21,Shaffer Kitchen,Mexican,5,1
+20,Smith Kitchen,South Indian,5,1
+19,Pacheco Kitchen,Chinese,5,1
+18,Lawrence Kitchen,Italian,5,1
+17,Robinson Kitchen,South Indian,5,1
+16,Gardner Kitchen,South Indian,5,1
+15,Santos Kitchen,South Indian,5,1
+14,Gonzalez Kitchen,South Indian,5,1
+13,Johnson Kitchen,Cafe,5,1
+12,Wagner Kitchen,Mughlai,5,1
+11,Robinson Kitchen,North Indian,5,1
+10,Johnson Kitchen,Bakery,5,1
+9,Henderson Kitchen,Mexican,5,1
+8,Miller Kitchen,Cafe,5,1
+7,Mcclain Kitchen,North Indian,5,1
+6,Rhodes Kitchen,North Indian,5,1
+5,Doyle Kitchen,North Indian,5,1
+4,Walker Kitchen,Italian,5,1
+3,Hill Kitchen,Bakery,5,1
+2,Johnson Kitchen,Mughlai,5,1
+1,Fowler Kitchen,Chinese,5,1

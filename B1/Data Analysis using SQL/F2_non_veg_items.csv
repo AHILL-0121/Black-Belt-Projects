@@ -1,0 +1,53 @@
+restaurant_id,restaurant_name,item_name
+1,Fowler Kitchen,Chilli Chicken
+2,Johnson Kitchen,Nihari
+2,Johnson Kitchen,Kebab
+5,Doyle Kitchen,Butter Chicken
+6,Rhodes Kitchen,Butter Chicken
+7,Mcclain Kitchen,Butter Chicken
+8,Miller Kitchen,Chicken Wrap
+11,Robinson Kitchen,Butter Chicken
+12,Wagner Kitchen,Kebab
+12,Wagner Kitchen,Nihari
+13,Johnson Kitchen,Chicken Wrap
+19,Pacheco Kitchen,Chilli Chicken
+22,Wolfe Kitchen,Butter Chicken
+24,Moore Kitchen,Chilli Chicken
+25,Bernard Kitchen,Chilli Chicken
+30,Munoz Kitchen,Butter Chicken
+32,Blair Kitchen,Butter Chicken
+33,Herrera Kitchen,Butter Chicken
+34,Dudley Kitchen,Nihari
+34,Dudley Kitchen,Kebab
+35,Gray Kitchen,Nihari
+35,Gray Kitchen,Kebab
+36,Arnold Kitchen,Chicken Wrap
+38,Montgomery Kitchen,Butter Chicken
+40,Ray Kitchen,Chilli Chicken
+41,Bush Kitchen,Butter Chicken
+43,Perez Kitchen,Butter Chicken
+44,Roberts Kitchen,Kebab
+44,Roberts Kitchen,Nihari
+51,Wood Kitchen,Nihari
+51,Wood Kitchen,Kebab
+53,Adams Kitchen,Kebab
+53,Adams Kitchen,Nihari
+54,Zuniga Kitchen,Chicken Wrap
+56,Lynch Kitchen,Kebab
+56,Lynch Kitchen,Nihari
+57,Jackson Kitchen,Butter Chicken
+59,Martin Kitchen,Butter Chicken
+60,Gray Kitchen,Chilli Chicken
+61,Mayo Kitchen,Chilli Chicken
+63,Hawkins Kitchen,Chicken Wrap
+64,Cohen Kitchen,Chilli Chicken
+67,Perez Kitchen,Butter Chicken
+68,Johnson Kitchen,Chicken Wrap
+69,Stewart Kitchen,Butter Chicken
+70,Adams Kitchen,Nihari
+70,Adams Kitchen,Kebab
+73,Walter Kitchen,Butter Chicken
+74,Edwards Kitchen,Chicken Wrap
+78,Ellis Kitchen,Butter Chicken
+79,Baker Kitchen,Chilli Chicken
+80,Wright Kitchen,Butter Chicken

@@ -1,0 +1,401 @@
+restaurant_id,restaurant_name,item_name,total_qty,item_rank
+1,Fowler Kitchen,Hakka Noodles,47,1
+1,Fowler Kitchen,Chilli Chicken,47,1
+1,Fowler Kitchen,Spring Rolls,47,1
+1,Fowler Kitchen,Manchurian,47,1
+1,Fowler Kitchen,Fried Rice,47,1
+2,Johnson Kitchen,Sheermal,46,1
+2,Johnson Kitchen,Biryani,46,1
+2,Johnson Kitchen,Nihari,46,1
+2,Johnson Kitchen,Kebab,46,1
+2,Johnson Kitchen,Korma,46,1
+3,Hill Kitchen,Croissant,50,1
+3,Hill Kitchen,Brownie,50,1
+3,Hill Kitchen,Cheesecake,50,1
+3,Hill Kitchen,Blueberry Muffin,50,1
+3,Hill Kitchen,Banana Bread,50,1
+4,Walker Kitchen,Pasta Alfredo,38,1
+4,Walker Kitchen,Lasagna,38,1
+4,Walker Kitchen,Arrabbiata Pasta,38,1
+4,Walker Kitchen,Bruschetta,38,1
+4,Walker Kitchen,Margherita Pizza,38,1
+5,Doyle Kitchen,Naan,58,1
+5,Doyle Kitchen,Dal Makhani,58,1
+5,Doyle Kitchen,Paneer Tikka,58,1
+5,Doyle Kitchen,Butter Chicken,58,1
+5,Doyle Kitchen,Chole Bhature,58,1
+6,Rhodes Kitchen,Butter Chicken,21,1
+6,Rhodes Kitchen,Chole Bhature,21,1
+6,Rhodes Kitchen,Paneer Tikka,21,1
+6,Rhodes Kitchen,Naan,21,1
+6,Rhodes Kitchen,Dal Makhani,21,1
+7,Mcclain Kitchen,Chole Bhature,38,1
+7,Mcclain Kitchen,Dal Makhani,38,1
+7,Mcclain Kitchen,Butter Chicken,38,1
+7,Mcclain Kitchen,Paneer Tikka,38,1
+7,Mcclain Kitchen,Naan,38,1
+8,Miller Kitchen,Club Sandwich,50,1
+8,Miller Kitchen,Chicken Wrap,50,1
+8,Miller Kitchen,Caesar Salad,50,1
+8,Miller Kitchen,Veg Wrap,50,1
+8,Miller Kitchen,Pancakes,50,1
+9,Henderson Kitchen,Tacos,26,1
+9,Henderson Kitchen,Burrito,26,1
+9,Henderson Kitchen,Nachos,26,1
+9,Henderson Kitchen,Churros,26,1
+9,Henderson Kitchen,Quesadilla,26,1
+10,Johnson Kitchen,Banana Bread,40,1
+10,Johnson Kitchen,Blueberry Muffin,40,1
+10,Johnson Kitchen,Brownie,40,1
+10,Johnson Kitchen,Cheesecake,40,1
+10,Johnson Kitchen,Croissant,40,1
+11,Robinson Kitchen,Dal Makhani,34,1
+11,Robinson Kitchen,Paneer Tikka,34,1
+11,Robinson Kitchen,Chole Bhature,34,1
+11,Robinson Kitchen,Naan,34,1
+11,Robinson Kitchen,Butter Chicken,34,1
+12,Wagner Kitchen,Sheermal,39,1
+12,Wagner Kitchen,Kebab,39,1
+12,Wagner Kitchen,Biryani,39,1
+12,Wagner Kitchen,Korma,39,1
+12,Wagner Kitchen,Nihari,39,1
+13,Johnson Kitchen,Pancakes,47,1
+13,Johnson Kitchen,Veg Wrap,47,1
+13,Johnson Kitchen,Chicken Wrap,47,1
+13,Johnson Kitchen,Caesar Salad,47,1
+13,Johnson Kitchen,Club Sandwich,47,1
+14,Gonzalez Kitchen,Masala Dosa,39,1
+14,Gonzalez Kitchen,Vada,39,1
+14,Gonzalez Kitchen,Idli Sambar,39,1
+14,Gonzalez Kitchen,Pongal,39,1
+14,Gonzalez Kitchen,Uttapam,39,1
+15,Santos Kitchen,Uttapam,43,1
+15,Santos Kitchen,Vada,43,1
+15,Santos Kitchen,Masala Dosa,43,1
+15,Santos Kitchen,Idli Sambar,43,1
+15,Santos Kitchen,Pongal,43,1
+16,Gardner Kitchen,Idli Sambar,41,1
+16,Gardner Kitchen,Vada,41,1
+16,Gardner Kitchen,Masala Dosa,41,1
+16,Gardner Kitchen,Pongal,41,1
+16,Gardner Kitchen,Uttapam,41,1
+17,Robinson Kitchen,Uttapam,37,1
+17,Robinson Kitchen,Pongal,37,1
+17,Robinson Kitchen,Idli Sambar,37,1
+17,Robinson Kitchen,Masala Dosa,37,1
+17,Robinson Kitchen,Vada,37,1
+18,Lawrence Kitchen,Margherita Pizza,28,1
+18,Lawrence Kitchen,Bruschetta,28,1
+18,Lawrence Kitchen,Lasagna,28,1
+18,Lawrence Kitchen,Arrabbiata Pasta,28,1
+18,Lawrence Kitchen,Pasta Alfredo,28,1
+19,Pacheco Kitchen,Spring Rolls,38,1
+19,Pacheco Kitchen,Hakka Noodles,38,1
+19,Pacheco Kitchen,Fried Rice,38,1
+19,Pacheco Kitchen,Chilli Chicken,38,1
+19,Pacheco Kitchen,Manchurian,38,1
+20,Smith Kitchen,Uttapam,46,1
+20,Smith Kitchen,Masala Dosa,46,1
+20,Smith Kitchen,Vada,46,1
+20,Smith Kitchen,Pongal,46,1
+20,Smith Kitchen,Idli Sambar,46,1
+21,Shaffer Kitchen,Tacos,73,1
+21,Shaffer Kitchen,Quesadilla,73,1
+21,Shaffer Kitchen,Burrito,73,1
+21,Shaffer Kitchen,Churros,73,1
+21,Shaffer Kitchen,Nachos,73,1
+22,Wolfe Kitchen,Dal Makhani,32,1
+22,Wolfe Kitchen,Paneer Tikka,32,1
+22,Wolfe Kitchen,Chole Bhature,32,1
+22,Wolfe Kitchen,Butter Chicken,32,1
+22,Wolfe Kitchen,Naan,32,1
+23,Peterson Kitchen,Idli Sambar,39,1
+23,Peterson Kitchen,Vada,39,1
+23,Peterson Kitchen,Masala Dosa,39,1
+23,Peterson Kitchen,Pongal,39,1
+23,Peterson Kitchen,Uttapam,39,1
+24,Moore Kitchen,Hakka Noodles,46,1
+24,Moore Kitchen,Spring Rolls,46,1
+24,Moore Kitchen,Fried Rice,46,1
+24,Moore Kitchen,Chilli Chicken,46,1
+24,Moore Kitchen,Manchurian,46,1
+25,Bernard Kitchen,Fried Rice,41,1
+25,Bernard Kitchen,Hakka Noodles,41,1
+25,Bernard Kitchen,Manchurian,41,1
+25,Bernard Kitchen,Spring Rolls,41,1
+25,Bernard Kitchen,Chilli Chicken,41,1
+26,Rogers Kitchen,Brownie,50,1
+26,Rogers Kitchen,Banana Bread,50,1
+26,Rogers Kitchen,Blueberry Muffin,50,1
+26,Rogers Kitchen,Croissant,50,1
+26,Rogers Kitchen,Cheesecake,50,1
+27,Davis Kitchen,Idli Sambar,19,1
+27,Davis Kitchen,Uttapam,19,1
+27,Davis Kitchen,Vada,19,1
+27,Davis Kitchen,Pongal,19,1
+27,Davis Kitchen,Masala Dosa,19,1
+28,Davis Kitchen,Lasagna,36,1
+28,Davis Kitchen,Bruschetta,36,1
+28,Davis Kitchen,Margherita Pizza,36,1
+28,Davis Kitchen,Arrabbiata Pasta,36,1
+28,Davis Kitchen,Pasta Alfredo,36,1
+29,Abbott Kitchen,Arrabbiata Pasta,26,1
+29,Abbott Kitchen,Margherita Pizza,26,1
+29,Abbott Kitchen,Bruschetta,26,1
+29,Abbott Kitchen,Lasagna,26,1
+29,Abbott Kitchen,Pasta Alfredo,26,1
+30,Munoz Kitchen,Butter Chicken,47,1
+30,Munoz Kitchen,Chole Bhature,47,1
+30,Munoz Kitchen,Naan,47,1
+30,Munoz Kitchen,Dal Makhani,47,1
+30,Munoz Kitchen,Paneer Tikka,47,1
+31,Roman Kitchen,Tacos,29,1
+31,Roman Kitchen,Burrito,29,1
+31,Roman Kitchen,Nachos,29,1
+31,Roman Kitchen,Quesadilla,29,1
+31,Roman Kitchen,Churros,29,1
+32,Blair Kitchen,Chole Bhature,56,1
+32,Blair Kitchen,Naan,56,1
+32,Blair Kitchen,Butter Chicken,56,1
+32,Blair Kitchen,Paneer Tikka,56,1
+32,Blair Kitchen,Dal Makhani,56,1
+33,Herrera Kitchen,Butter Chicken,41,1
+33,Herrera Kitchen,Chole Bhature,41,1
+33,Herrera Kitchen,Dal Makhani,41,1
+33,Herrera Kitchen,Paneer Tikka,41,1
+33,Herrera Kitchen,Naan,41,1
+34,Dudley Kitchen,Korma,27,1
+34,Dudley Kitchen,Sheermal,27,1
+34,Dudley Kitchen,Nihari,27,1
+34,Dudley Kitchen,Biryani,27,1
+34,Dudley Kitchen,Kebab,27,1
+35,Gray Kitchen,Korma,46,1
+35,Gray Kitchen,Nihari,46,1
+35,Gray Kitchen,Biryani,46,1
+35,Gray Kitchen,Sheermal,46,1
+35,Gray Kitchen,Kebab,46,1
+36,Arnold Kitchen,Pancakes,50,1
+36,Arnold Kitchen,Caesar Salad,50,1
+36,Arnold Kitchen,Club Sandwich,50,1
+36,Arnold Kitchen,Veg Wrap,50,1
+36,Arnold Kitchen,Chicken Wrap,50,1
+37,Calderon Kitchen,Pongal,35,1
+37,Calderon Kitchen,Idli Sambar,35,1
+37,Calderon Kitchen,Masala Dosa,35,1
+37,Calderon Kitchen,Uttapam,35,1
+37,Calderon Kitchen,Vada,35,1
+38,Montgomery Kitchen,Chole Bhature,22,1
+38,Montgomery Kitchen,Butter Chicken,22,1
+38,Montgomery Kitchen,Naan,22,1
+38,Montgomery Kitchen,Dal Makhani,22,1
+38,Montgomery Kitchen,Paneer Tikka,22,1
+39,Hensley Kitchen,Nachos,38,1
+39,Hensley Kitchen,Churros,38,1
+39,Hensley Kitchen,Tacos,38,1
+39,Hensley Kitchen,Burrito,38,1
+39,Hensley Kitchen,Quesadilla,38,1
+40,Ray Kitchen,Manchurian,19,1
+40,Ray Kitchen,Hakka Noodles,19,1
+40,Ray Kitchen,Fried Rice,19,1
+40,Ray Kitchen,Chilli Chicken,19,1
+40,Ray Kitchen,Spring Rolls,19,1
+41,Bush Kitchen,Naan,37,1
+41,Bush Kitchen,Chole Bhature,37,1
+41,Bush Kitchen,Butter Chicken,37,1
+41,Bush Kitchen,Dal Makhani,37,1
+41,Bush Kitchen,Paneer Tikka,37,1
+42,Williams Kitchen,Margherita Pizza,33,1
+42,Williams Kitchen,Bruschetta,33,1
+42,Williams Kitchen,Arrabbiata Pasta,33,1
+42,Williams Kitchen,Pasta Alfredo,33,1
+42,Williams Kitchen,Lasagna,33,1
+43,Perez Kitchen,Chole Bhature,40,1
+43,Perez Kitchen,Naan,40,1
+43,Perez Kitchen,Dal Makhani,40,1
+43,Perez Kitchen,Butter Chicken,40,1
+43,Perez Kitchen,Paneer Tikka,40,1
+44,Roberts Kitchen,Kebab,46,1
+44,Roberts Kitchen,Biryani,46,1
+44,Roberts Kitchen,Nihari,46,1
+44,Roberts Kitchen,Korma,46,1
+44,Roberts Kitchen,Sheermal,46,1
+45,Miller Kitchen,Masala Dosa,29,1
+45,Miller Kitchen,Idli Sambar,29,1
+45,Miller Kitchen,Vada,29,1
+45,Miller Kitchen,Uttapam,29,1
+45,Miller Kitchen,Pongal,29,1
+46,Hall Kitchen,Churros,36,1
+46,Hall Kitchen,Quesadilla,36,1
+46,Hall Kitchen,Burrito,36,1
+46,Hall Kitchen,Tacos,36,1
+46,Hall Kitchen,Nachos,36,1
+47,Garcia Kitchen,Vada,44,1
+47,Garcia Kitchen,Pongal,44,1
+47,Garcia Kitchen,Masala Dosa,44,1
+47,Garcia Kitchen,Idli Sambar,44,1
+47,Garcia Kitchen,Uttapam,44,1
+48,Ramirez Kitchen,Margherita Pizza,44,1
+48,Ramirez Kitchen,Bruschetta,44,1
+48,Ramirez Kitchen,Pasta Alfredo,44,1
+48,Ramirez Kitchen,Lasagna,44,1
+48,Ramirez Kitchen,Arrabbiata Pasta,44,1
+49,Reid Kitchen,Bruschetta,37,1
+49,Reid Kitchen,Arrabbiata Pasta,37,1
+49,Reid Kitchen,Margherita Pizza,37,1
+49,Reid Kitchen,Pasta Alfredo,37,1
+49,Reid Kitchen,Lasagna,37,1
+50,Diaz Kitchen,Vada,38,1
+50,Diaz Kitchen,Uttapam,38,1
+50,Diaz Kitchen,Masala Dosa,38,1
+50,Diaz Kitchen,Idli Sambar,38,1
+50,Diaz Kitchen,Pongal,38,1
+51,Wood Kitchen,Sheermal,25,1
+51,Wood Kitchen,Nihari,25,1
+51,Wood Kitchen,Korma,25,1
+51,Wood Kitchen,Biryani,25,1
+51,Wood Kitchen,Kebab,25,1
+52,Clark Kitchen,Croissant,36,1
+52,Clark Kitchen,Cheesecake,36,1
+52,Clark Kitchen,Blueberry Muffin,36,1
+52,Clark Kitchen,Banana Bread,36,1
+52,Clark Kitchen,Brownie,36,1
+53,Adams Kitchen,Sheermal,16,1
+53,Adams Kitchen,Kebab,16,1
+53,Adams Kitchen,Nihari,16,1
+53,Adams Kitchen,Korma,16,1
+53,Adams Kitchen,Biryani,16,1
+54,Zuniga Kitchen,Pancakes,25,1
+54,Zuniga Kitchen,Caesar Salad,25,1
+54,Zuniga Kitchen,Veg Wrap,25,1
+54,Zuniga Kitchen,Club Sandwich,25,1
+54,Zuniga Kitchen,Chicken Wrap,25,1
+55,Wong Kitchen,Arrabbiata Pasta,44,1
+55,Wong Kitchen,Margherita Pizza,44,1
+55,Wong Kitchen,Lasagna,44,1
+55,Wong Kitchen,Pasta Alfredo,44,1
+55,Wong Kitchen,Bruschetta,44,1
+56,Lynch Kitchen,Kebab,37,1
+56,Lynch Kitchen,Korma,37,1
+56,Lynch Kitchen,Nihari,37,1
+56,Lynch Kitchen,Sheermal,37,1
+56,Lynch Kitchen,Biryani,37,1
+57,Jackson Kitchen,Butter Chicken,28,1
+57,Jackson Kitchen,Paneer Tikka,28,1
+57,Jackson Kitchen,Dal Makhani,28,1
+57,Jackson Kitchen,Chole Bhature,28,1
+57,Jackson Kitchen,Naan,28,1
+58,Daniel Kitchen,Pongal,43,1
+58,Daniel Kitchen,Idli Sambar,43,1
+58,Daniel Kitchen,Masala Dosa,43,1
+58,Daniel Kitchen,Uttapam,43,1
+58,Daniel Kitchen,Vada,43,1
+59,Martin Kitchen,Dal Makhani,13,1
+59,Martin Kitchen,Paneer Tikka,13,1
+59,Martin Kitchen,Chole Bhature,13,1
+59,Martin Kitchen,Butter Chicken,13,1
+59,Martin Kitchen,Naan,13,1
+60,Gray Kitchen,Spring Rolls,62,1
+60,Gray Kitchen,Manchurian,62,1
+60,Gray Kitchen,Chilli Chicken,62,1
+60,Gray Kitchen,Hakka Noodles,62,1
+60,Gray Kitchen,Fried Rice,62,1
+61,Mayo Kitchen,Fried Rice,19,1
+61,Mayo Kitchen,Manchurian,19,1
+61,Mayo Kitchen,Hakka Noodles,19,1
+61,Mayo Kitchen,Chilli Chicken,19,1
+61,Mayo Kitchen,Spring Rolls,19,1
+62,Bowman Kitchen,Idli Sambar,28,1
+62,Bowman Kitchen,Vada,28,1
+62,Bowman Kitchen,Masala Dosa,28,1
+62,Bowman Kitchen,Pongal,28,1
+62,Bowman Kitchen,Uttapam,28,1
+63,Hawkins Kitchen,Caesar Salad,37,1
+63,Hawkins Kitchen,Veg Wrap,37,1
+63,Hawkins Kitchen,Club Sandwich,37,1
+63,Hawkins Kitchen,Pancakes,37,1
+63,Hawkins Kitchen,Chicken Wrap,37,1
+64,Cohen Kitchen,Fried Rice,29,1
+64,Cohen Kitchen,Spring Rolls,29,1
+64,Cohen Kitchen,Hakka Noodles,29,1
+64,Cohen Kitchen,Chilli Chicken,29,1
+64,Cohen Kitchen,Manchurian,29,1
+65,Cameron Kitchen,Vada,31,1
+65,Cameron Kitchen,Masala Dosa,31,1
+65,Cameron Kitchen,Idli Sambar,31,1
+65,Cameron Kitchen,Uttapam,31,1
+65,Cameron Kitchen,Pongal,31,1
+66,Parsons Kitchen,Margherita Pizza,39,1
+66,Parsons Kitchen,Bruschetta,39,1
+66,Parsons Kitchen,Pasta Alfredo,39,1
+66,Parsons Kitchen,Lasagna,39,1
+66,Parsons Kitchen,Arrabbiata Pasta,39,1
+67,Perez Kitchen,Butter Chicken,25,1
+67,Perez Kitchen,Naan,25,1
+67,Perez Kitchen,Paneer Tikka,25,1
+67,Perez Kitchen,Dal Makhani,25,1
+67,Perez Kitchen,Chole Bhature,25,1
+68,Johnson Kitchen,Caesar Salad,45,1
+68,Johnson Kitchen,Veg Wrap,45,1
+68,Johnson Kitchen,Pancakes,45,1
+68,Johnson Kitchen,Club Sandwich,45,1
+68,Johnson Kitchen,Chicken Wrap,45,1
+69,Stewart Kitchen,Chole Bhature,32,1
+69,Stewart Kitchen,Paneer Tikka,32,1
+69,Stewart Kitchen,Naan,32,1
+69,Stewart Kitchen,Dal Makhani,32,1
+69,Stewart Kitchen,Butter Chicken,32,1
+70,Adams Kitchen,Sheermal,56,1
+70,Adams Kitchen,Nihari,56,1
+70,Adams Kitchen,Korma,56,1
+70,Adams Kitchen,Biryani,56,1
+70,Adams Kitchen,Kebab,56,1
+71,Clark Kitchen,Banana Bread,29,1
+71,Clark Kitchen,Blueberry Muffin,29,1
+71,Clark Kitchen,Brownie,29,1
+71,Clark Kitchen,Cheesecake,29,1
+71,Clark Kitchen,Croissant,29,1
+72,Hahn Kitchen,Pongal,44,1
+72,Hahn Kitchen,Uttapam,44,1
+72,Hahn Kitchen,Vada,44,1
+72,Hahn Kitchen,Masala Dosa,44,1
+72,Hahn Kitchen,Idli Sambar,44,1
+73,Walter Kitchen,Chole Bhature,41,1
+73,Walter Kitchen,Butter Chicken,41,1
+73,Walter Kitchen,Paneer Tikka,41,1
+73,Walter Kitchen,Dal Makhani,41,1
+73,Walter Kitchen,Naan,41,1
+74,Edwards Kitchen,Pancakes,32,1
+74,Edwards Kitchen,Chicken Wrap,32,1
+74,Edwards Kitchen,Veg Wrap,32,1
+74,Edwards Kitchen,Caesar Salad,32,1
+74,Edwards Kitchen,Club Sandwich,32,1
+75,Rios Kitchen,Cheesecake,40,1
+75,Rios Kitchen,Banana Bread,40,1
+75,Rios Kitchen,Blueberry Muffin,40,1
+75,Rios Kitchen,Croissant,40,1
+75,Rios Kitchen,Brownie,40,1
+76,Foster Kitchen,Cheesecake,34,1
+76,Foster Kitchen,Blueberry Muffin,34,1
+76,Foster Kitchen,Croissant,34,1
+76,Foster Kitchen,Banana Bread,34,1
+76,Foster Kitchen,Brownie,34,1
+77,Rocha Kitchen,Brownie,27,1
+77,Rocha Kitchen,Cheesecake,27,1
+77,Rocha Kitchen,Croissant,27,1
+77,Rocha Kitchen,Blueberry Muffin,27,1
+77,Rocha Kitchen,Banana Bread,27,1
+78,Ellis Kitchen,Chole Bhature,36,1
+78,Ellis Kitchen,Butter Chicken,36,1
+78,Ellis Kitchen,Paneer Tikka,36,1
+78,Ellis Kitchen,Dal Makhani,36,1
+78,Ellis Kitchen,Naan,36,1
+79,Baker Kitchen,Manchurian,22,1
+79,Baker Kitchen,Spring Rolls,22,1
+79,Baker Kitchen,Hakka Noodles,22,1
+79,Baker Kitchen,Chilli Chicken,22,1
+79,Baker Kitchen,Fried Rice,22,1
+80,Wright Kitchen,Naan,39,1
+80,Wright Kitchen,Paneer Tikka,39,1
+80,Wright Kitchen,Butter Chicken,39,1
+80,Wright Kitchen,Chole Bhature,39,1
+80,Wright Kitchen,Dal Makhani,39,1
